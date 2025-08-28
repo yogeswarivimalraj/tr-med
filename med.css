@@ -1,0 +1,379 @@
+
+.sec{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin: 20px 0px 0px 0px;
+    background-color: #6BB33F;
+
+}
+@media (max-width: 767px) {
+
+.sec{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+
+.sec{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+}
+.a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.df{
+    display: flex;
+    gap: 30px;
+     margin: 20px 0px 0px 30px;
+    padding: 20px;
+}
+.kk{
+    color: #B0F984,#6BB33F;
+}
+.img{
+    transition: transform 0.3s ease;
+}
+@media (max-width: 767px) {
+.img{
+    width: 585px;
+    height: 200px;
+}}
+@media(min-width:768px) and (max-width:1023px){
+.img{
+    width: 900px;
+    height: 200px;
+}
+}
+.img:hover{
+transform: translateY(-10px) scale(1.3);
+}
+
+.overlay-text {
+  position: absolute;
+  top: 540px;
+  left: 0; 
+  width: 600px;
+  color:black; 
+  padding: 10px; 
+  opacity: 0;
+  transition: opacity 0.5s ease; 
+}
+
+.im-co:hover .overlay-text {
+  opacity: 1;
+}
+@media (max-width: 767px) {
+
+.overlay-text {
+  position: absolute;
+  top: 300px;
+  left: 0; 
+  width: 600px;
+  color:black; 
+  padding: 10px; 
+  opacity: 0;
+  transition: opacity 0.5s ease; 
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+
+.overlay-text {
+  position: absolute;
+  top: 300px;
+  left: 0; 
+  width: 600px;
+  color:black; 
+  padding: 10px; 
+  opacity: 0;
+  transition: opacity 0.5s ease; 
+}
+}
+.green {
+    background-color: #6BB33F;
+}
+.df1{
+    display: flex;
+}
+.imgg{
+    position: absolute;
+    top: 750px;
+    right: 30px;
+}
+@media (max-width: 767px) {
+.imgg{
+    position: absolute;
+    top: 580px;
+    right: 30px;
+    width: 100px;
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+.imgg{
+    position: absolute;
+    top: 450px;
+    right: 30px;
+    width: 150px;
+}
+}
+.hh1{
+    text-align: center;
+}
+.df2{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 200px;
+    width: 640px;
+    border-radius: 20px;
+}
+@media (max-width: 767px) {
+    .df2{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 100px;
+    width: 400px;
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+     .df2{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    width: 40px;
+}
+}
+@media (max-width: 767px) {
+    .imggg{
+        width: 100px;
+    }
+}
+.df2:hover{
+    opacity: 1;
+  transition: opacity 1.5s ease; 
+  opacity:0.7;
+  background-color: #adcf98;
+  transform: scale(1.05);
+}
+@media (max-width: 767px) {
+    .h4{
+       width: 420px; 
+    }
+}
+@media(min-width:768px) and (max-width:1023px){
+      .h4{
+       width: 550px; 
+    }
+}
+.img0{
+     border-radius: 200px;
+}
+.sec0{
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    background-color:#B0F984;
+    padding: 30px;
+}
+@media (max-width: 767px) {
+.sec0{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    background-color:#B0F984;
+    padding: 30px;
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+.sec0{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    background-color:#B0F984;
+    padding: 30px;
+}
+}
+.but{
+    background-color: black;
+    width: 180px;
+    color: aliceblue;
+    border-radius: 20px;
+}
+.but1{
+    text-align: center;
+    padding: 20px;
+    margin: 20p;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    text-align: center;
+}
+.br{
+    border-radius: 20px;
+}
+@media (max-width: 767px) {
+.grid{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+.grid{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+}
+.grid1{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: 30px;
+    border: solid rgb(228, 215, 215);
+}
+@media (max-width: 767px) {
+
+.grid1{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+
+.grid1{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+
+}
+}
+.grid2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    text-align: center;
+    background-color: #B0F984;
+}
+
+@media (max-width: 767px) {
+.grid2{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+.grid2{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+}
+.grid23{
+     display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin: 40px;
+
+}
+.divv{
+    background-color:#B0F984;
+    border-radius: 20px;
+    width: 300px;
+    height: 350px;
+    margin: 50px;
+    padding: 40px;
+}
+.immm{
+    border-radius: 100px;
+    
+}
+figcaption{
+    text-align: center;
+}
+@media (max-width: 767px) {
+.grid23{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    text-align: center;
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+.grid23{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    text-align: center;
+}}
+.end{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    background-color: #0f1f04;
+    color: aliceblue;
+}
+@media (max-width: 767px) {
+.img1{
+    width: 585px;
+    height: 200px;
+}}
+@media(min-width:768px) and (max-width:1023px){
+.img1{
+    width: 900px;
+    height: 200px;
+}
+}
+.hh2{
+    color: aliceblue;
+    text-align: center;
+    position: absolute;
+    top: 400px;
+    left: 600px;
+}
+@media (max-width: 767px) {
+.hh2{
+
+    top:350px ;
+    left: 100px;
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+    .hh2{
+top: 250px;
+left: 100px;
+    }
+}
+.pp{
+    background-color: aliceblue;
+}
+.sec00{
+    background-color: #66b436;
+    width: 400px;
+    height: 500px;
+    border-radius: 30px;
+    margin: 30px;
+    padding: 30px;
+}
+.now{
+    background-color: #0f1f04;
+    color: aliceblue;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+.gridcl{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+@media (max-width: 767px) {
+.gridcl{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+}
+@media(min-width:768px) and (max-width:1023px){
+.gridcl{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+}
+.a1{
+    text-decoration: none;
+    color: #0f1f04;
+}
+#email{
+    width: 600px;
+    height: 100px;
+    border-radius: 20px;
+}
